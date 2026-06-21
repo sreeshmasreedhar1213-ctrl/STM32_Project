@@ -1,0 +1,10 @@
+15:31:17 **** Incremental Build of configuration Debug for project STM32_Drivers_Project ****
+make -j4 all 
+arm-none-eabi-size  STM32_Drivers_Project.elf 
+   text	   data	    bss	    dec	    hex	filename
+   2128	      0	   1568	   3696	    e70	STM32_Drivers_Project.elf
+Finished building: default.size.stdout
+ 
+
+15:31:17 Build Finished. 0 errors, 0 warnings. (took 458ms)
+
